@@ -1,0 +1,3 @@
+DEMO-101,Toyota Corolla,45
+DEMO-102,Volkswagen Golf,50
+DEMO-103,Hyundai i20,35
